@@ -1,0 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=Jacques+Francois&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Crimson+Text&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Habibi&display=swap');
+
+/*elementos base*/
+body{
+    background: #0F0F0F;
+    font-family: 'Crimson Text';
+    color: white;
+}
+
+/*Navegador*/
+.navul{
+    display: flex;
+    align-items: center;
+    background-color: #9AA3B9;
+    padding: 15px 40px;
+    height: 111px;
+    margin-top: 55px;
+}
+
+.logo{
+    position: absolute;
+    left: 20px; /*left e top sao diferentes a margin pois define a posição exata do elemento e não adiciona um espaço ao redor. Funciona em relaçao a um container especifico. Usei pois queria modificar somente o posicionamento do logo acima do header.*/
+    top: px; 
+}
+
+.logo img {
+    width: 240px;
+    height: 222px;
+    left: 3px;
+    top: 0px;
+    display: block;
+}
+
+nav .navlinks{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    list-style: none;
+    width: 100%; /* Ocupa todo o espaço para centralizar */
+    gap: 30px; /* Espaçamento igual entre os itens */
+    margin: 0;
+    padding: 0;
+}
+
+nav .navlinks a{
+    text-decoration: none;
+    color: #000000;
+    font-family: 'Habibi';
+    font-size: 14px;
+    letter-spacing: 4px; /* Espaçamento entre as letras */
+    font-weight: bold;
+    padding: 8px 10px;
+    margin-right: 67px;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    border-radius: 5px;
+    background: #AAA0A0;
+}
+
+nav .navlinks a:hover{
+    color: #5f3535;
+}
+
+
+/*Rodape*/
+
+footer img{
+    align-items: center;
+    margin-top: 20px;
+    margin-left: 45%;
+    width: 150px;
+    opacity: 0.50;
+    filter: drop-shadow(0px 4px 4px rgba(0, 0, 0, 0.25));
+}
+
+footer p{
+    align-items: center;
+    margin-left: 44%;
+
+    color: #313235;
+}
+
+.textosub{
+    width: 628px;
+    margin-left: 2%;
+
+    /*ESTILIZAÇÃO DA FONTE*/
+    font-family: 'Crimson Text';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 1.5;
+
+    color: #FFFFFF;
+}
+
+/*conteúdo da página*/
+.conteudo{
+    margin: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+}
+
+.conteudo p{
+    margin-left: 25px;
+    font-family: 'Crimson Text';
+    font-style: normal;
+    text-align: center;
+    font-size: 28px;
+
+    color: #FFFFFF;
+}
+
+

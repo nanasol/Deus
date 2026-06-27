@@ -1,0 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=Jacquard+24&display=swap');
+
+body {
+    background-color: #0F0F0F;
+    align-items: center;
+    display: flex;
+}
+
+.lp {
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.centroimg{
+    display: flex;
+    align-items: center;
+}
+
+.centroimg img{
+    margin-left: 650px;
+    width: 1000px;
+    height: 700px;
+    border-radius: 142px;
+}
+
+.fototitle {
+    position: relative;
+    width: 300px;
+    align-items: center;
+}
+
+.hades{
+    margin-left: 250px;
+    width: 1300px;
+    align-items: center;
+}
+
+.hades2{
+    width: 200px;
+    height: 70px;
+    margin-left: 850px;
+}
+
+.conteudao{
+    position: relative;
+    width: 200px;
+    align-items: center;
+}
+
+.olhoesquerda{
+    margin-bottom: 20px;
+    margin-left: 1200px;
+}
+
+.olhodireita img{
+    margin-bottom: 20px;
+    margin-left: 400px;
+}
+
+footer{
+    margin-top: 90%;
+    margin-left: 7%;
+}
+footer .navlinks{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    list-style: none;
+    gap: 30px; /* Espaçamento igual entre os itens */
+}
+
+footer .navlinks a{
+    text-decoration: none;
+    color: #000000;
+    font-family: 'Habibi';
+    font-size: 30px;
+    letter-spacing: 4px; /* Espaçamento entre as letras */
+    font-weight: bold;
+    padding: 8px 10px;
+    margin-right: 67px;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    border-radius: 5px;
+    background: #AAA0A0;
+}
+

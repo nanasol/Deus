@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Jacques+Francois&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Crimson+Text&display=swap');
+
+body{
+    background-image: url('../imagens/coisofundo.png');
+    background-position: center center;
+    background-size: cover;
+}
+
+.subtitulo1 {
+    margin-left: 2%;
+    margin-top: 40px;
+
+    font-family: 'Jacques Francois';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 40px;
+    line-height: 63px;
+    letter-spacing: 0.42em;
+
+    color: #9F3030;
+}
+
+hr{
+    height: 10px;
+    margin-top: 20px;
+
+    background: #5E1818;
+    border-radius: 10px;
+    border-color: #5E1818;
+}
+
+.conteudo img {
+    display: flex;
+    margin-top: 50px;
+    margin-left: 200px;
+    margin-right: 50px;
+    border-radius: 18px;
+}
+
+.conteudo img:hover{
+    transform: scale(1.05);
+    transition: transform 0.3s ease;
+}

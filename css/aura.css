@@ -1,0 +1,114 @@
+@import url('https://fonts.googleapis.com/css2?family=Jacques+Francois&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Crimson+Text&display=swap');
+
+
+/*subtitulo e imagem*/
+.parte1{
+    margin: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+}
+
+.subtitulo2 {
+    margin-left: 2%;
+    margin-top: 40px;
+
+    font-family: 'Jacques Francois';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 40px;
+    line-height: 63px;
+    letter-spacing: 0.42em;
+
+    color: #234DD8;
+}
+
+.subtitulo2 img {
+    display: flex;
+    margin-top: 20px;
+    border-radius: 10px;
+    width: 693.58px;
+    height: 275.9px;
+}
+
+.parte2 p{
+    margin-right: 5px;
+    font-family: 'Crimson Text';
+    font-size: 18px;
+    line-height: 30px;
+    text-align: center;
+}
+
+.list ul{
+    font-size: 18px;
+    margin: 10px;
+    padding-left: 13px;
+    text-align: start;
+    background: #D9D9D9;
+    border-radius: 10px;
+    color: #234DD8;
+
+}
+
+
+hr{
+    height: 10px;
+    margin-top: 10px;
+
+    background: #101D73;
+    border-radius: 10px;
+    border-color: #101D73;
+}
+
+.personagens{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end; 
+    gap: 2px;
+}
+
+.cards {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+.foto img {
+    width: 250px;
+    height: auto; 
+    display: block;
+    margin-bottom: 40px;
+    margin-left: 40px;
+    border-radius: 8px;
+}
+
+.fotoivan img{
+    width: 220px;
+    height: auto; 
+    display: block;
+    margin-left: 55px;
+    margin-top: 25px;
+    margin-bottom: 30px;
+    border-radius: 8px;
+}
+
+.foto img:hover, .fotoivan img:hover, .subtitulo2 img:hover{
+    transform: scale(1.05);
+    transition: transform 0.3s ease;
+}
+
+.legenda, .legenda2{
+    background-color: #32353b; /* Cinza escuro idêntico ao da imagem */
+    color: #e0e0e0;
+    font-size: 14px;
+    padding: 6px 10px;
+    border-radius: 20px; /* Deixa as bordas bem arredondadas em formato de pílula */
+    margin-top: 10px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
